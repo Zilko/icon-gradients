@@ -9,7 +9,7 @@
 #include "ColorNode.hpp"
 #include "PlayerToggle.hpp"
 
-class GradientLayer : public Popup, public ColorPickerDelegate, public TextInputDelegate {
+class GradientLayer : public Popup, public ColorPickerDelegate {
 
 private:
 
@@ -96,11 +96,11 @@ private:
     void updateGradient(bool = false, bool = false, bool = false);
     void updateCountLabel();
     void updateUI();
+    void textChanged();
 
     void colorValueChanged(ccColor3B) override;
-    void textChanged(CCTextInputNode*) override;
     void keyDown(enumKeyCodes, double) override;
-    void scrollWheel(float, float) override;
+    bool scrollWheel(float, float) override;
 
 public:
 

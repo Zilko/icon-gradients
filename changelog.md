@@ -1,3 +1,7 @@
+# 1.3.12
+
+* port ts
+
 # 1.3.11
 
 * fixed crash? lets find out
