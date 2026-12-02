@@ -1,3 +1,7 @@
+# 1.3.13
+
+* fixed load gradient scroll position
+
 # 1.3.12
 
 * port ts
